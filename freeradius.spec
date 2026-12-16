@@ -2,15 +2,15 @@
 
 Summary: High-performance and highly configurable free RADIUS server
 Name: freeradius
-Version: 3.2.7
-Release:	7
+Version: 3.2.11
+Release:	1
 License: GPL-2.0-or-later AND LGPL-2.0-or-later
 Group: Development/Other
 URL: https://www.freeradius.org/
 
 %global dist_base freeradius-server-%{version}
 
-Source0: ftp://ftp.freeradius.org/pub/radius/%{dist_base}.tar.bz2
+Source0: https://github.com/FreeRADIUS/freeradius-server/releases/download/release_%(echo %{version} | tr . _)/freeradius-server-%{version}.tar.bz2
 Source100: radiusd.service
 Source102: freeradius-logrotate
 Source103: freeradius-pam-conf
@@ -27,7 +27,6 @@ Patch7: freeradius-ease-openssl-version-check.patch
 Patch8: freeradius-configure-c99.patch
 Patch9: freeradius-openssl-no-engine.patch
 Patch10: freeradius-no-sqlippool-tool.patch
-Patch11: freeradius-openssl3-asn1-opaque.patch
 
 %global docdir %{?_pkgdocdir}%{!?_pkgdocdir:%{_docdir}/%{name}-%{version}}
 
@@ -220,7 +219,6 @@ This plugin provides Memcached support for the FreeRADIUS server project.
 %patch -P8 -p1
 %patch -P9 -p1
 %patch -P10 -p1
-%patch -P11 -p1
 
 %build
 # Force compile/link options, extra security for network facing daemon
