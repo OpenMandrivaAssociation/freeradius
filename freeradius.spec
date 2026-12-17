@@ -405,6 +405,8 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-config/files/*
 %dir %attr(750,root,radiusd) %{_sysconfdir}/raddb/mods-config/preprocess
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-config/preprocess/*
+%dir %attr(750,root,radiusd) %{_sysconfdir}/raddb/mods-config/kafka
+%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-config/kafka/messages-json.conf
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-config/realm/freeradius-naptr-to-home-server.sh
 
 %dir %attr(750,root,radiusd) %{_sysconfdir}/raddb/mods-config/sql
@@ -419,6 +421,7 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %{_sysconfdir}/raddb/sites-available/README
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/aws-nlb
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/resource-check
+%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/reverse-coa
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/control-socket
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/decoupled-accounting
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/robust-proxy-accounting
@@ -483,6 +486,8 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/inner-eap
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/ippool
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/json
+%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/kafka
+%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/kafka_async
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/ldap_google
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/linelog
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/logintime
@@ -529,6 +534,7 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/detail
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/detail.log
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/digest
+%config(missingok) %{_sysconfdir}/raddb/mods-enabled/dpsk
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/dynamic_clients
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/eap
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/echo
@@ -608,6 +614,7 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %{_libdir}/freeradius/rlm_eap_md5.so
 %{_libdir}/freeradius/rlm_eap_mschapv2.so
 %{_libdir}/freeradius/rlm_eap_peap.so
+%{_libdir}/freeradius/rlm_eap_psk.so
 %{_libdir}/freeradius/rlm_eap_pwd.so
 %{_libdir}/freeradius/rlm_eap_sim.so
 %{_libdir}/freeradius/rlm_eap_tls.so
@@ -852,6 +859,7 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-config/sql/main/sqlite/process-radacct-new-data-usage-period.sh
 
 %{_libdir}/freeradius/rlm_sql_sqlite.so
+%{_libdir}/freeradius/rlm_cache_sqlite.so
 
 %files ldap
 %{_libdir}/freeradius/rlm_ldap.so
