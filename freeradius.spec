@@ -422,7 +422,6 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/control-socket
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/decoupled-accounting
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/robust-proxy-accounting
-%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/soh
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/coa
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/coa-relay
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/sites-available/example
@@ -505,7 +504,6 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/replicate
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/smbpasswd
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/smsotp
-%attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/soh
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/sometimes
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/sql
 %attr(640,root,radiusd) %config(noreplace) %{_sysconfdir}/raddb/mods-available/sql_map
@@ -548,7 +546,6 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/radutmp
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/realm
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/replicate
-%config(missingok) %{_sysconfdir}/raddb/mods-enabled/soh
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/sradutmp
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/totp
 %config(missingok) %{_sysconfdir}/raddb/mods-enabled/unix
@@ -631,7 +628,6 @@ cp src/LICENSE.openssl %{buildroot}/%{docdir}/LICENSE.openssl
 %{_libdir}/freeradius/rlm_radutmp.so
 %{_libdir}/freeradius/rlm_realm.so
 %{_libdir}/freeradius/rlm_replicate.so
-%{_libdir}/freeradius/rlm_soh.so
 %{_libdir}/freeradius/rlm_sometimes.so
 %{_libdir}/freeradius/rlm_sql.so
 %{_libdir}/freeradius/rlm_sqlcounter.so
