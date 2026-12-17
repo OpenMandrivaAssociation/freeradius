@@ -322,11 +322,11 @@ rm -r %{buildroot}%{_sysconfdir}/raddb/mods-config/sql/moonshot-targeted-ids
 rm %{buildroot}/%{_sysconfdir}/raddb/mods-available/unbound
 rm %{buildroot}/%{_sysconfdir}/raddb/mods-config/unbound/default.conf
 rm %{buildroot}/%{_sysconfdir}/raddb/mods-available/couchbase
-rm %{buildroot}/%{_sysconfdir}/raddb/mods-available/abfab*
-rm %{buildroot}/%{_sysconfdir}/raddb/mods-available/moonshot-targeted-ids
-rm %{buildroot}/%{_sysconfdir}/raddb/policy.d/abfab*
-rm %{buildroot}/%{_sysconfdir}/raddb/policy.d/moonshot-targeted-ids
-rm %{buildroot}/%{_sysconfdir}/raddb/sites-available/abfab*
+rm -f %{buildroot}/%{_sysconfdir}/raddb/mods-available/abfab*
+rm -f %{buildroot}/%{_sysconfdir}/raddb/mods-available/moonshot-targeted-ids
+rm -f %{buildroot}/%{_sysconfdir}/raddb/policy.d/abfab*
+rm -f %{buildroot}/%{_sysconfdir}/raddb/policy.d/moonshot-targeted-ids
+rm -f %{buildroot}/%{_sysconfdir}/raddb/sites-available/abfab*
 
 rm %{buildroot}/%{_libdir}/freeradius/rlm_test.so
 
